@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jgg6521精工厂_精密加工定制_高端机械零部件制造</title>
+<meta name="description" content="jgg6521精工厂专注高精度机械零部件加工与定制制造，提供CNC精密加工、非标零件定制、小批量试产与品质检测服务，工艺稳定、交期可控。">
+<meta name="keywords" content="jgg6521精工厂,精密加工,机械零部件定制,CNC加工">
+<meta name="author" content="jgg6521精工厂">
+<meta property="og:title" content="jgg6521精工厂_精密加工定制_高端机械零部件制造">
+<meta property="og:description" content="jgg6521精工厂专注高精度机械零部件加工与定制制造，提供CNC精密加工、非标零件定制、小批量试产与品质检测服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5c8c;
+  --brand-dark:#0a3f61;
+  --brand-light:#e3f0f8;
+  --accent:#e07b39;
+  --ink:#16232e;
+  --ink-soft:#4a5b69;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --line:#d8e3ec;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(15,92,140,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* 顶栏 */
+.topbar{background:var(--brand-dark);color:#dbeaf5;font-size:.82rem}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+.topbar span{opacity:.9}
+
+/* 头部导航 */
+.header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo .mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:700}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;padding:.5rem .8rem;font-size:1rem;cursor:pointer}
+.nav-list{display:flex;gap:.35rem;list-style:none;align-items:center}
+.nav-list a{display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);font-size:.93rem;font-weight:500}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-cta{background:var(--brand);color:#fff !important;padding:.5rem 1rem !important;border-radius:999px}
+.nav-cta:hover{background:var(--brand-dark) !important}
+
+/* Hero */
+.hero{position:relative;color:#fff;background:linear-gradient(120deg,rgba(10,63,97,.93),rgba(15,92,140,.80)),url("https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;overflow:hidden}
+.hero-inner{padding:clamp(3rem,8vw,5.5rem) 0;max-width:760px}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.28rem .85rem;border-radius:999px;font-size:.8rem;letter-spacing:1px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;font-weight:800;margin-bottom:1rem}
+.hero p{font-size:clamp(.95rem,1.8vw,1.06rem);color:#e5f0f8;margin-bottom:1.6rem;max-width:640px}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;transition:.25s;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c8662a;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-stats{display:flex;gap:clamp(1rem,4vw,3rem);margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div small{color:#cbe0ef;font-size:.82rem}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:720px;margin-bottom:2.2rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:.35rem 0 .7rem;color:var(--brand-dark);line-height:1.35}
+.sec-head p{color:var(--ink-soft);font-size:.96rem}
+
+/* 服务网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:.28s;box-shadow:0 2px 6px rgba(15,92,140,.04)}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd4e4}
+.card .ico{width:46px;height:46px;border-radius:12px;background:var(--brand-light);display:grid;place-items:center;font-size:1.3rem;margin-bottom:.9rem}
+.card h3{font-size:1.06rem;color:var(--brand-dark);margin-bottom:.5rem}
+.card p{font-size:.9rem;color:var(--ink-soft)}
+
+/* 能力数据带 */
+.band{background:linear-gradient(135deg,var(--brand-dark),#0f5c8c);color:#fff}
+.band .grid-4{gap:1.5rem;text-align:center}
+.band .item strong{display:block;font-size:clamp(1.6rem,4vw,2.3rem);color:#f5b878}
+.band .item span{font-size:.88rem;color:#d4e6f2}
+
+/* 图文区块 */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.4rem,2.8vw,1.95rem);color:var(--brand-dark);margin-bottom:1rem;line-height:1.35}
+.split p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.95rem}
+.checklist{list-style:none;display:grid;gap:.55rem;margin-top:1rem}
+.checklist li{padding-left:1.6rem;position:relative;font-size:.92rem;color:var(--ink)}
+.checklist li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+
+/* 筛选 & 作品 */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-soft);padding:.4rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.case-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.28s;display:flex;flex-direction:column}
+.case-card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.case-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.case-card .body{padding:1.1rem 1.2rem}
+.case-card h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.35rem}
+.case-card p{font-size:.86rem;color:var(--ink-soft)}
+.case-card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;font-size:.8rem;color:#7b8b98}
+.like-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.22rem .7rem;font-size:.78rem;cursor:pointer;color:var(--ink-soft);transition:.2s}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fdeee4;border-color:var(--accent);color:var(--accent);font-weight:700}
+
+/* 文章/资讯 */
+.news-item{display:flex;gap:1.1rem;padding:1.1rem 0;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:0}
+.news-item time{flex:0 0 86px;color:var(--brand);font-weight:700;font-size:.85rem;padding-top:.15rem}
+.news-item h3{font-size:1rem;color:var(--ink);margin-bottom:.25rem}
+.news-item p{font-size:.88rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.97rem;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;cursor:pointer}
+.faq-q .sign{color:var(--accent);font-weight:800;transition:.25s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.9rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1rem}
+
+/* 联系/CTA */
+.cta-box{background:linear-gradient(120deg,#0a3f61,#0f5c8c);border-radius:20px;padding:clamp(1.8rem,5vw,3.2rem);color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.cta-box h2{font-size:clamp(1.35rem,3vw,1.9rem);margin-bottom:.7rem}
+.cta-box p{color:#d3e5f1;font-size:.94rem}
+.cta-form{display:grid;gap:.7rem}
+.cta-form input,.cta-form textarea{width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font-size:.9rem;font-family:inherit}
+.cta-form input::placeholder,.cta-form textarea::placeholder{color:#b9d2e2}
+.cta-form input:focus,.cta-form textarea:focus{outline:2px solid var(--accent);background:rgba(255,255,255,.18)}
+.cta-form button{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:.75rem;font-weight:700;cursor:pointer;transition:.2s}
+.cta-form button:hover{background:#c8662a}
+.form-note{font-size:.78rem;color:#a9c8db}
+
+/* 页脚 */
+footer{background:#0a2b41;color:#b9d0df;padding:2.6rem 0 1.4rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+footer ul{list-style:none;display:grid;gap:.45rem}
+footer a{color:#b9d0df}
+footer a:hover{color:#f5b878}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fabbd}
+
+/* 返回顶部 & Toast */
+.to-top{position:fixed;right:1.1rem;bottom:1.3rem;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{position:fixed;inset:0;background:rgba(10,43,65,.6);display:none;place-items:center;z-index:100;padding:1rem}
+.modal.show{display:grid}
+.modal-inner{background:#fff;border-radius:16px;padding:1.8rem;max-width:460px;width:100%;position:relative}
+.modal-inner h3{color:var(--brand-dark);margin-bottom:.6rem}
+.modal-inner p{font-size:.9rem;color:var(--ink-soft)}
+.modal-close{position:absolute;top:.7rem;right:.9rem;background:none;border:0;font-size:1.2rem;cursor:pointer;color:var(--ink-soft)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .cta-box{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-list{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem;display:none}
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .9rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .news-item{flex-direction:column;gap:.3rem}
+  .hero-stats{gap:1.4rem}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar .container{justify-content:center;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>jgg6521精工厂 · 高精度零部件定制与加工服务</span>
+    <span>工作日 08:30–18:00 · 在线技术咨询</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="jgg6521精工厂首页">
+      <span class="mark" aria-hidden="true">JG</span>
+      <span>jgg6521精工厂</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#services">加工服务</a></li>
+        <li><a href="#ability">制造能力</a></li>
+        <li><a href="#cases">案例展示</a></li>
+        <li><a href="#process">工艺流程</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">立即询价</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <span class="tag">精密加工 · 非标定制 · 品质可控</span>
+      <h1 id="heroTitle">jgg6521精工厂：让每一个精密零件都经得起测量</h1>
+      <p>jgg6521精工厂深耕精密机械零部件加工领域，围绕CNC精密加工、非标零件定制、小批量试产与来图来样制造，为装备、自动化、电子设备等行业提供稳定可控的加工方案。从图纸评审到成品交付，每一道工序都有据可查。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#contact">获取加工方案</a>
+        <a class="btn btn-ghost" href="#cases">查看加工案例</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>±0.01mm</strong><small>常规加工公差控制</small></div>
+        <div><strong>48h</strong><small>样品快速打样响应</small></div>
+        <div><strong>98.6%</strong><small>批次一次交检合格率</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Services</span>
+        <h2 id="servicesTitle">jgg6521精工厂的核心加工服务</h2>
+        <p>面向不同结构复杂度与批量需求，提供从单件打样到中批量交付的完整加工链路，工艺路线可按零件特征灵活组合。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚙️</div>
+          <h3>CNC精密加工</h3>
+          <p>三轴、四轴与五轴加工中心协同作业，适合箱体、端盖、支架、连接件等结构件，兼顾精度与表面质量。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📐</div>
+          <h3>非标零件定制</h3>
+          <p>依据图纸或实物样件进行工艺评估，输出材料建议、加工方案与公差可行性分析，减少反复试错成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>精密检测服务</h3>
+          <p>配置影像测量、三坐标检测与粗糙度检测手段，关键尺寸全检或抽检，出具可追溯的检测记录。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧱</div>
+          <h3>多材料加工</h3>
+          <p>覆盖铝合金、不锈钢、碳钢、黄铜、工程塑料等常用材料，按使用场景匹配切削参数与后处理方式。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>小批量快速试产</h3>
+          <p>为研发验证与新品导入阶段提供小批量试产，缩短打样到量产的衔接周期。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛠️</div>
+          <h3>表面处理配套</h3>
+          <p>阳极氧化、喷砂、发黑、电镀等外协工艺统一管理，保障外观与功能的一致性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 能力数据 -->
+  <section id="ability" class="band" aria-labelledby="abilityTitle">
+    <div class="container">
+      <div class="sec-head" style="margin-bottom:1.8rem">
+        <span class="kicker" style="color:#f5b878">Capability</span>
+        <h2 id="abilityTitle" style="color:#fff">jgg6521精工厂的制造能力</h2>
+        <p style="color:#d4e6f2">设备、人员与质量体系共同支撑稳定交付，加工能力随订单结构持续优化。</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="item"><strong>32台</strong><span>CNC加工设备</span></div>
+        <div class="item"><strong>15年</strong><span>精密加工经验</span></div>
+        <div class="item"><strong>±0.01mm</strong><span>常规尺寸公差</span></div>
+        <div class="item"><strong>7天</strong><span>小批量平均交期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文介绍 -->
+  <section aria-labelledby="aboutTitle">
+    <div class="container split">
+      <div>
+        <span class="kicker" style="color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px">About Us</span>
+        <h2 id="aboutTitle">为什么研发团队愿意把图纸交给jgg6521精工厂</h2>
+        <p>精密加工的价值不只在设备参数上，更在于对图纸意图的理解。jgg6521精工厂在接单初期即安排工艺工程师参与评审，针对薄壁变形、深腔加工、装配基准等问题提前给出建议。</p>
+        <p>在实际生产中，jgg6521精工厂采用工序流转卡管理，每道工序完成后记录加工参数与操作人，出现异常可快速定位原因。对于关键尺寸，采用先粗后精、分阶段释放应力的加工思路，减少后续变形风险。</p>
+        <ul class="checklist">
+          <li>图纸评审与工艺可行性分析同步进行</li>
+          <li>关键尺寸设置过程检验节点</li>
+          <li>材料批次与检测记录双向可追溯</li>
+          <li>交付前统一外观与包装检查</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70" alt="jgg6521精工厂内CNC精密加工设备正在切削金属零件" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- 案例筛选 -->
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Cases</span>
+        <h2 id="casesTitle">jgg6521精工厂加工案例</h2>
+        <p>不同行业的零件有着不同的加工重点，以下案例展示了jgg6521精工厂在结构件、连接件与功能件上的处理方式。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="案例标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="auto">自动化装备</button>
+        <button class="chip" data-filter="elec">电子设备</button>
+        <button class="chip" data-filter="new">新能源</button>
+        <button class="chip" data-filter="med">医疗仪器</button>
+      </div>
+      <div class="grid grid-3" id="caseGrid">
+        <article class="case-card" data-cat="auto">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="jgg6521精工厂加工的自动化设备铝合金结构件" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>自动化设备铝合金结构件</h3>
+            <p>针对装配孔位一致性要求，采用多工序基准统一方案，保证部件互换性。</p>
+            <div class="meta">
+              <span>材料：6061 铝合金</span>
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span>36</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="case-card" data-cat="elec">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=70" alt="jgg6521精工厂生产的电子设备精密连接件" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>电子设备精密连接件</h3>
+            <p>小尺寸零件批量加工，重点控制毛刺与表面粗糙度，满足装配手感。</p>
+            <div class="meta">
+              <span>材料：黄铜</span>
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span>52</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="case-card" data-cat="new">
+          <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=800&q=70" alt="jgg6521精工厂加工的新能源设备不锈钢零部件" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>新能源设备不锈钢零部件</h3>
+            <p>不锈钢材料粘结性强，通过调整刀具与冷却策略改善加工表面质量。</p>
+            <div class="meta">
+              <span>材料：304 不锈钢</span>
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span>41</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="case-card" data-cat="med">
+          <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=800&q=70" alt="jgg6521精工厂加工的医疗仪器精密零部件" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>医疗仪器精密零部件</h3>
+            <p>对清洁度与尺寸稳定性要求较高，采用精加工后去应力处理流程。</p>
+            <div class="meta">
+              <span>材料：316 不锈钢</span>
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span>29</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="case-card" data-cat="auto">
+          <img src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=800&q=70" alt="jgg6521精工厂加工的工装夹具定位板" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>工装夹具定位板</h3>
+            <p>平面度控制是重点，通过多面装夹与对称去除材料降低变形。</p>
+            <div class="meta">
+              <span>材料：45# 碳钢</span>
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span>47</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="case-card" data-cat="elec">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="jgg6521精工厂加工的设备散热底座" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>设备散热底座</h3>
+            <p>兼顾散热面积与安装精度，加工后进行表面处理以提升耐蚀表现。</p>
+            <div class="meta">
+              <span>材料：铝合金</span>
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span>33</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p style="margin-top:1.2rem;font-size:.84rem;color:var(--ink-soft)">以上案例用于展示工艺思路，具体结构与参数以实际图纸评审结果为准。</p>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section id="process" aria-labelledby="processTitle" style="background:#eef5f9">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Process</span>
+        <h2 id="processTitle">从图纸到交付：jgg6521精工厂的加工流程</h2>
+        <p>清晰的流程节点让沟通更高效，也让每个环节的责任边界更明确。</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="card"><div class="ico" aria-hidden="true">1</div><h3>需求沟通</h3><p>确认零件用途、材料、数量与公差要求，明确交付时间。</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">2</div><h3>工艺评审</h3><p>工程师评估加工难点，输出工艺路线与注意事项。</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">3</div><h3>打样确认</h3><p>首件检测并发送检测报告，确认后进入批量生产。</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">4</div><h3>交付跟踪</h3><p>出货前抽检、包装与物流跟踪，形成闭环记录。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container grid grid-2" style="align-items:start">
+      <div>
+        <div class="sec-head">
+          <span class="kicker">Insights</span>
+          <h2 id="newsTitle">精密加工行业资讯</h2>
+          <p>整理与精密加工相关的技术观察与行业动态，帮助理解工艺选择背后的逻辑。</p>
+        </div>
+        <div>
+          <article class="news-item">
+            <time datetime="2026-11-26">2026-11-26</time>
+            <div><h3>精密加工中薄壁件变形的常见控制思路</h3><p>薄壁结构刚性弱，装夹力、切削热与残余应力都会影响最终尺寸，合理分配工序可有效降低变形。</p></div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-12">2026-11-12</time>
+            <div><h3>铝合金零件表面处理与尺寸的关系</h3><p>阳极氧化会在表面生成氧化膜，对配合尺寸有细微影响，需在图纸评审阶段提前沟通。</p></div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-30">2026-10-30</time>
+            <div><h3>小批量加工如何平衡成本与精度</h3><p>研发阶段更应关注可制造性，合理的公差设置能显著降低加工难度与试错成本。</p></div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-16">2026-10-16</time>
+            <div><h3>检测数据在来料与出货环节的价值</h3><p>建立尺寸检测记录不仅方便追溯，也能为后续结构优化提供真实数据支撑。</p></div>
+          </article>
+        </div>
+      </div>
+      <div>
+        <div class="card" style="padding:1.6rem">
+          <h3 style="margin-bottom:.8rem">技术观察：精度不只是数字</h3>
+          <p style="margin-bottom:.8rem">精度是精密加工的核心指标，但稳定实现同一精度更难。jgg6521精工厂更关注工序一致性：同一批材料、同一套程序、同一批刀具参数，让结果具备可重复性。</p>
+          <p style="margin-bottom:.8rem">在非标定制场景中，图纸往往只给出最终状态，而加工中间状态需要工艺工程师补全。对薄壁件、深腔件和细长件，先做工艺验证再批量投产，是降低风险的常见做法。</p>
+          <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=700&q=70" alt="jgg6521精工厂的工程师使用测量仪器检测精密零件尺寸" loading="lazy" width="700" height="460" style="border-radius:12px;margin-top:.6rem">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#eef5f9">
+    <div class="container" style="max-width:860px">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于jgg6521精工厂的常见问题</h2>
+        <p>以下问题来自客户在询价与加工过程中的高频疑问。</p>
+      </div>
+      <div class="faq-item open">
+        <button class="faq-q" type="button" aria-expanded="true">打样需要提供哪些资料？<span class="sign">+</span></button>
+        <div class="faq-a">通常需要二维图纸或三维模型，标注材料、数量、关键公差与表面处理要求。若是实物样件，也可提供清晰照片与关键尺寸，由工程师协助评估。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">小批量订单是否也可以承接？<span class="sign">+</span></button>
+        <div class="faq-a">jgg6521精工厂可承接单件打样与小批量试产，也支持中批量持续供货。数量不同会影响工艺路线与报价方式，建议在询价时说明阶段需求。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">关键尺寸如何保证一致性？<span class="sign">+</span></button>
+        <div class="faq-a">通过工序检验与首件确认建立基准，关键尺寸采用固定程序固定刀具策略加工，并按批次进行抽检记录，出现偏差可及时回溯。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">表面处理是否可以一并安排？<span class="sign">+</span></button>
+        <div class="faq-a">可以。阳极氧化、喷砂、发黑、电镀等常用工艺由jgg6521精工厂统一协调外协，减少客户多头沟通，同时控制外观一致性。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <h2 id="contactTitle">把图纸交给jgg6521精工厂</h2>
+          <p>提交零件需求后，工艺工程师会结合材料、精度与批量给出加工建议与报价参考，帮助你在研发阶段做出更合适的决策。</p>
+          <p style="margin-top:.9rem;font-size:.86rem;color:#b9d2e2">服务时间：工作日 08:30–18:00 · 支持远程技术沟通</p>
+        </div>
+        <form class="cta-form" id="contactForm" novalidate>
+          <input type="text" name="name" placeholder="您的称呼" aria-label="您的称呼" required>
+          <input type="tel" name="phone" placeholder="联系电话" aria-label="联系电话" required>
+          <textarea name="msg" rows="3" placeholder="零件材料、数量与精度要求" aria-label="需求描述" required></textarea>
+          <button type="submit">提交需求</button>
+          <span class="form-note">提交后将由技术顾问与您联系确认细节。</span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>jgg6521精工厂</h4>
+        <p>专注精密机械零部件加工与非标定制，以稳定工艺与可追溯质量服务研发与制造团队。</p>
+      </div>
+      <div>
+        <h4>加工服务</h4>
+        <ul>
+          <li><a href="#services">CNC精密加工</a></li>
+          <li><a href="#services">非标零件定制</a></li>
+          <li><a href="#services">精密检测</a></li>
+          <li><a href="#process">加工流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#ability">制造能力</a></li>
+          <li><a href="#cases">加工案例</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>技术咨询：工作日 08:30–18:00</li>
+          <li>邮件：service@jgg6521.com</li>
+          <li><a href="#contact">在线提交需求</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 jgg6521精工厂 · 精密加工与零部件定制</span>
+      <span>本站内容用于展示加工服务与工艺说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交成功</h3>
+    <p id="modalText">感谢您的需求提交，技术顾问会在工作时间内与您联系，进一步确认零件材料与加工要求。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "jgg6521精工厂",
+  "description": "jgg6521精工厂专注高精度机械零部件加工与定制制造，提供CNC精密加工、非标零件定制、小批量试产与品质检测服务。",
+  "email": "service@jgg6521.com",
+  "foundingDate": "2011",
+  "areaServed": "CN",
+  "knowsAbout": ["精密加工", "非标零件定制", "CNC加工", "机械零部件制造"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "jgg6521精工厂",
+  "url": "https://www.jgg6521.com/",
+  "inLanguage": "zh-CN",
+  "publisher": {"@type":"Organization","name":"jgg6521精工厂"}
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('navList');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 案例筛选 */
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var cards=document.querySelectorAll('#caseGrid .case-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=show?'flex':'none';
+      });
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var num=parseInt(span.textContent,10);
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?(num+1):(num-1);
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已点赞该案例':'已取消点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 表单 */
+  var form=document.getElementById('contactForm');
+  var modal=document.getElementById('modal');
+  var modalClose=document.getElementById('modalClose');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var inputs=form.querySelectorAll('input,textarea');
+    var ok=true;
+    inputs.forEach(function(el){
+      if(!el.value.trim()){ok=false;el.style.borderColor='#e07b39';}
+      else{el.style.borderColor='';}
+    });
+    if(!ok){showToast('请填写完整的需求信息');return;}
+    modal.classList.add('show');
+    form.reset();
+  });
+  modalClose.addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('show');});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
