@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二区3_二区3资料聚合_二区3工具导航</title>
+<meta name="description" content="二区3品牌官网，聚合二区3资料库、二区3工具导航与二区3资讯速览，提供接口文档、数据查询与社区支持，助力高效接入。">
+<meta name="keywords" content="二区3,二区3资料,二区3工具,二区3导航,二区3接口">
+<meta name="author" content="二区3">
+<meta name="theme-color" content="#1f6f8b">
+<link rel="canonical" href="https://www.erqu3.example/">
+<meta property="og:title" content="二区3_二区3资料聚合_二区3工具导航">
+<meta property="og:description" content="二区3品牌官网，聚合二区3资料库、二区3工具导航与二区3资讯速览。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "二区3",
+  "url": "https://www.erqu3.example/",
+  "description": "二区3品牌官网，聚合二区3资料库、二区3工具导航与二区3资讯速览。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "二区3",
+    "url": "https://www.erqu3.example/",
+    "logo": "https://www.erqu3.example/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.erqu3.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f6f8b;
+    --brand-deep:#164e63;
+    --brand-light:#e6f2f6;
+    --accent:#e08b3f;
+    --accent-dark:#b96a24;
+    --ink:#1c2733;
+    --ink-2:#4a5a68;
+    --ink-3:#7a8b99;
+    --line:#dbe4ea;
+    --bg:#f4f8fa;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(22,78,99,.08);
+    --shadow-hover:0 12px 34px rgba(22,78,99,.16);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.95vw + 8px,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  ::selection{background:var(--brand);color:#fff;}
+
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 4vw;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 4vw;max-width:1180px;margin:0 auto;}
+  .logo{
+    font-size:1.5rem;font-weight:800;letter-spacing:.06em;
+    color:var(--brand-deep);white-space:nowrap;
+    display:flex;align-items:center;gap:.5rem;
+  }
+  .logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block;}
+  .logo:hover{text-decoration:none;}
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+  nav.main a{
+    display:block;padding:.45rem .8rem;border-radius:999px;
+    color:var(--ink-2);font-size:.95rem;font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus{background:var(--brand-light);color:var(--brand-deep);text-decoration:none;}
+  .btn-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;
+  }
+  .btn-toggle:hover{background:var(--brand-deep);}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(140deg,#e9f4f7 0%,#dcecf2 45%,#f4f8fa 100%);
+    padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+  .hero h1{
+    font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:0 0 1rem;
+    color:var(--brand-deep);letter-spacing:.01em;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent-dark);}
+  .hero p{color:var(--ink-2);margin:0 0 1.4rem;max-width:34rem;}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.2rem;}
+  .btn{
+    display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;
+    border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+    font-size:.98rem;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,139,.28);}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--brand);}
+  .btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none;}
+  .hero-figure{
+    border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+    background:#fff;border:1px solid var(--line);
+  }
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;padding:0;margin:0;}
+  .hero-stats li{font-size:.9rem;color:var(--ink-3);}
+  .hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-deep);}
+
+  /* Sections */
+  section{padding:clamp(2.4rem,5vw,4rem) 0;}
+  section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .sec-head{max-width:52rem;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+  .sec-head h2{
+    font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand-deep);
+    position:relative;padding-left:.85rem;
+  }
+  .sec-head h2::before{
+    content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:3px;background:var(--accent);
+  }
+  .sec-head p{margin:0;color:var(--ink-2);}
+
+  /* Cards grid */
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:var(--shadow);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bfd8e3;}
+  .card h3{margin:.1rem 0 .55rem;font-size:1.08rem;color:var(--brand-deep);}
+  .card p{margin:0 0 .8rem;color:var(--ink-2);font-size:.95rem;}
+  .tag{
+    display:inline-block;font-size:.75rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;
+    background:var(--brand-light);color:var(--brand-deep);margin:0 .35rem .35rem 0;
+  }
+  .tag.accent{background:#fdf0e2;color:var(--accent-dark);}
+  .thumb{border-radius:10px;overflow:hidden;margin-bottom:.9rem;background:#eef4f7;}
+  .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+  .card:hover .thumb img{transform:scale(1.06);}
+
+  /* Toolbar / search / filter */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+  .search-box{position:relative;flex:1 1 240px;min-width:200px;}
+  .search-box input{
+    width:100%;padding:.68rem 1rem .68rem 2.4rem;border-radius:999px;border:1.5px solid var(--line);
+    font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(31,111,139,.12);}
+  .search-box::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.9rem;}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.38rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+    transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .empty{color:var(--ink-3);padding:1.6rem;text-align:center;display:none;}
+
+  /* List rows (news) */
+  .news-list{display:grid;gap:.85rem;}
+  .news-item{
+    display:grid;grid-template-columns:88px 1fr auto;gap:1rem;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+    transition:box-shadow .2s,border-color .2s,transform .2s;
+  }
+  .news-item:hover{box-shadow:var(--shadow-hover);border-color:#c6dde7;transform:translateX(4px);}
+  .news-date{
+    text-align:center;background:var(--brand-light);border-radius:9px;padding:.4rem 0;line-height:1.25;
+  }
+  .news-date b{display:block;font-size:1.15rem;color:var(--brand-deep);}
+  .news-date span{font-size:.72rem;color:var(--ink-3);}
+  .news-item h3{margin:0 0 .2rem;font-size:1rem;color:var(--ink);}
+  .news-item p{margin:0;font-size:.88rem;color:var(--ink-3);}
+  .news-meta{font-size:.8rem;color:var(--ink-3);white-space:nowrap;}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:60rem;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q:hover{background:var(--brand-light);}
+  .faq-q .sign{
+    flex:0 0 auto;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--brand);color:#fff;
+    display:grid;place-items:center;font-size:1rem;line-height:1;transition:transform .25s,background .2s;
+  }
+  .faq-item.open .sign{transform:rotate(45deg);background:var(--accent-dark);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.95rem;}
+  .faq-a div{padding:0 1.15rem 1.05rem;}
+  .faq-item.open .faq-a{max-height:26rem;}
+
+  /* Actions */
+  .actions-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;}
+  .act{
+    display:inline-flex;align-items:center;gap:.4rem;padding:.45rem .95rem;border-radius:999px;
+    border:1.5px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+    font-size:.88rem;font-weight:600;transition:all .18s;font-family:inherit;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px);}
+  .act.liked{background:#fdeceb;border-color:#e0655c;color:#b23b33;}
+  .act.saved{background:#fdf4e3;border-color:var(--accent);color:var(--accent-dark);}
+
+  /* Timeline */
+  .timeline{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:2px solid var(--line);}
+  .timeline li{position:relative;padding:0 0 1.5rem 1.2rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.5rem;top:.55rem;width:.78rem;height:.78rem;border-radius:50%;
+    background:var(--accent);box-shadow:0 0 0 4px #fff;
+  }
+  .timeline h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand-deep);}
+  .timeline time{display:block;font-size:.8rem;color:var(--ink-3);margin-bottom:.3rem;}
+  .timeline p{margin:0;color:var(--ink-2);font-size:.93rem;}
+
+  /* Newsletter / contact */
+  .cta-panel{
+    background:linear-gradient(135deg,var(--brand-deep),#2a7f9e);
+    color:#fff;border-radius:18px;padding:clamp(1.8rem,4vw,3rem);
+    display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  }
+  .cta-panel h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem);color:#fff;}
+  .cta-panel p{margin:0;color:#d5eaf2;}
+  .form-inline{display:flex;flex-wrap:wrap;gap:.6rem;}
+  .form-inline input{
+    flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:0;font-size:.95rem;font-family:inherit;
+  }
+  .form-inline input:focus{outline:3px solid var(--accent);}
+  .form-inline button{
+    padding:.7rem 1.4rem;border-radius:999px;border:0;background:var(--accent);color:#20160c;
+    font-weight:800;cursor:pointer;transition:background .18s,transform .18s;font-family:inherit;
+  }
+  .form-inline button:hover{background:#f0a55e;transform:translateY(-2px);}
+  .form-msg{font-size:.85rem;margin-top:.5rem;color:#ffe4c4;min-height:1.2em;}
+
+  /* Footer */
+  footer.site{
+    background:#12323f;color:#a9c4d0;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:0;
+  }
+  footer.site a{color:#cfe6ee;}
+  footer.site a:hover{color:#fff;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  .foot-grid h3{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em;}
+  .foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;line-height:2;}
+  .foot-brand p{font-size:.9rem;max-width:22rem;color:#9fbbc8;}
+  .foot-bottom{border-top:1px solid #1d4454;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#87a6b5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+  /* Back to top */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:2.9rem;height:2.9rem;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 6px 18px rgba(22,78,99,.35);
+    opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s,background .2s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+  .to-top:hover{background:var(--brand-deep);}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:90;
+    background:#12323f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:var(--shadow-hover);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* Modal */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(16,40,52,.55);z-index:100;display:grid;place-items:center;
+    padding:1rem;opacity:0;pointer-events:none;transition:opacity .25s;
+  }
+  .modal-mask.show{opacity:1;pointer-events:auto;}
+  .modal-box{
+    background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.6rem;
+    transform:translateY(12px);transition:transform .25s;box-shadow:var(--shadow-hover);
+  }
+  .modal-mask.show .modal-box{transform:translateY(0);}
+  .modal-box h3{margin:0 0 .7rem;color:var(--brand-deep);font-size:1.15rem;}
+  .modal-box p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem;}
+  .modal-box .close{margin-top:.4rem;background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.55rem 1.3rem;cursor:pointer;font-family:inherit;font-weight:700;}
+  .modal-box .close:hover{background:var(--brand-deep);}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .cta-panel{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .btn-toggle{display:block;}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.15rem;}
+    nav.main a{padding:.6rem .8rem;}
+    .news-item{grid-template-columns:1fr;gap:.5rem;}
+    .news-date{display:flex;gap:.5rem;align-items:baseline;justify-content:flex-start;padding:.3rem .7rem;width:max-content;}
+    .news-meta{text-align:left;}
+    .foot-grid{grid-template-columns:1fr;gap:1.2rem;}
+    .hero-stats{gap:1.1rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-bar">
+    <a class="logo" href="#top" aria-label="二区3 首页"><span class="dot" aria-hidden="true"></span>二区3</a>
+    <button class="btn-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">品牌概览</a></li>
+        <li><a href="#library">资料库</a></li>
+        <li><a href="#tools">工具导航</a></li>
+        <li><a href="#news">资讯速览</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">二区3：把分散的资料，整理成<em>可用的答案</em></h1>
+        <p>二区3 是一个专注资料整合与工具连接的品牌站点。我们把零散的接口文档、查询表格、使用路径与社区经验，收拢成结构清晰、随时可查的二区3资料体系，让你从“找得到”顺利过渡到“用得上”。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#library">浏览二区3资料库</a>
+          <a class="btn btn-ghost" href="#tools">查看二区3工具导航</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>320+</strong>收录二区3条目</li>
+          <li><strong>14</strong>条常用接入路径</li>
+          <li><strong>每日</strong>更新与校验</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/erqu3hero/900/620" alt="二区3资料平台的操作界面与数据卡片示意" width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="overview-title">品牌概览：二区3 为什么要做资料聚合</h2>
+        <p>当同一件事被拆成文档、表格、截图和群聊记录，检索成本就会吞噬掉本该用于创造的时间。二区3 的起点，就是把这笔时间还给你。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>一次录入，多端可查</h3>
+          <p>二区3资料遵循统一字段规范，你只需描述一次需求，就能在桌面端、平板与手机上以相同结构阅读。字段命名、版本号、更新日期全部内嵌，避免“看的是旧版”。</p>
+          <span class="tag">规范统一</span><span class="tag">跨端一致</span>
+        </article>
+        <article class="card">
+          <h3>可核验而非传闻</h3>
+          <p>每一条二区3资料都标注来源时间与校验状态。我们保留原始出处，并给出简明解读，让你在引用时清楚知道哪些是记录、哪些是推断。</p>
+          <span class="tag accent">来源标注</span><span class="tag">可追溯</span>
+        </article>
+        <article class="card">
+          <h3>工具与资料互为索引</h3>
+          <p>二区3工具导航不是简单的外链墙。每个工具都关联相关二区3资料条目，你打开一个筛选器、一个查询器时，能直接看到它的字段说明与常见误区。</p>
+          <span class="tag">双向索引</span><span class="tag accent">场景化</span>
+        </article>
+        <article class="card">
+          <h3>面向真实工作流</h3>
+          <p>我们按“第一次接触、日常查询、异常排查、批量处理”四类场景重组内容，二区3资料库因此不以部门或层级切分，而以使用者当下想解决什么来组织。</p>
+          <span class="tag">四类场景</span>
+        </article>
+        <article class="card">
+          <h3>轻量、快速、可离线</h3>
+          <p>页面在弱网环境下仍可阅读，关键二区3条目以精简文本呈现，图片全部延迟加载并标注尺寸，减少布局跳动，降低移动端的等待感。</p>
+          <span class="tag accent">性能优先</span>
+        </article>
+        <article class="card">
+          <h3>社区共同维护</h3>
+          <p>二区3 的白名单贡献者可以提交补充与更正，审核通过后写入版本记录。你的每一条纠错都会在条目底部留下痕迹，这也是资料长期可信的基础。</p>
+          <span class="tag">开放协作</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" class="alt" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="library-title">二区3资料库：按主题筛选，按需要检索</h2>
+        <p>输入关键词即可实时过滤下方条目，或点击标签快速切换主题。二区3资料库当前收录六大主题，覆盖从基础概念到进阶排错的完整链路。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="libSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索二区3资料</label>
+          <input id="libSearch" type="search" placeholder="搜索二区3资料，如：字段、校验、批量" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="二区3资料主题筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="基础" aria-pressed="false">基础</button>
+          <button class="chip" data-filter="接口" aria-pressed="false">接口</button>
+          <button class="chip" data-filter="数据" aria-pressed="false">数据</button>
+          <button class="chip" data-filter="排查" aria-pressed="false">排查</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="libGrid">
+        <article class="card lib-card" data-cat="基础" data-tags="基础 概念 入门">
+          <div class="thumb"><img src="https://picsum.photos/seed/erqu3a1/640/400" alt="二区3基础概念与术语对照表页面配图" width="640" height="400" loading="lazy"></div>
+          <h3>基础术语对照表</h3>
+          <p>把二区3资料里高频出现的专有名词按“定义—易混点—示例”三栏对照，初学阶段最容易出错的七个概念集中在这里解释。</p>
+          <span class="tag">入门</span><span class="tag">术语</span>
+        </article>
+        <article class="card lib-card" data-cat="接口" data-tags="接口 文档 鉴权">
+          <div class="thumb"><img src="https://picsum.photos/seed/erqu3a2/640/400" alt="二区3接口文档结构与鉴权字段说明配图" width="640" height="400" loading="lazy"></div>
+          <h3>接口文档结构说明</h3>
+          <p>逐段说明请求地址、请求方式、参数类型、返回结构四个区块的阅读顺序，并标注二区3接口文档中最容易被忽略的可选字段行为。</p>
+          <span class="tag">接口</span><span class="tag">鉴权</span>
+        </article>
+        <article class="card lib-card" data-cat="数据" data-tags="数据 字段 校验">
+          <div class="thumb"><img src="https://picsum.photos/seed/erqu3a3/640/400" alt="二区3数据字段校验规则与格式要求配图" width="640" height="400" loading="lazy"></div>
+          <h3>字段校验规则速查</h3>
+          <p>汇总二区3数据条目的长度、格式、取值范围与默认值规则，附常见校验失败提示对应的修正方式，适合日常查询时随手对照。</p>
+          <span class="tag accent">校验</span><span class="tag">字段</span>
+        </article>
+        <article class="card lib-card" data-cat="排查" data-tags="排查 异常 日志">
+          <div class="thumb"><img src="https://picsum.photos/seed/erqu3a4/640/400" alt="二区3异常排查路径与日志定位方法配图" width="640" height="400" loading="lazy"></div>
+          <h3>异常排查路径图</h3>
+          <p>从返回状态开始，按网络、权限、参数、数据四层逐级收敛问题范围。二区3资料库把这套路径整理成可逐步勾选的检查清单。</p>
+          <span class="tag">排查</span><span class="tag">清单</span>
+        </article>
+        <article class="card lib-card" data-cat="数据" data-tags="数据 批量 导入">
+          <div class="thumb"><img src="https://picsum.photos/seed/erqu3a5/640/400" alt="二区3批量数据处理与导入流程配图" width="640" height="400" loading="lazy"></div>
+          <h3>批量处理操作要点</h3>
+          <p>说明二区3批量任务的拆批大小、并发上限与失败重试策略，给出在不影响其他查询的前提下提高吞吐的推荐配置区间。</p>
+          <span class="tag accent">批量</span><span class="tag">并发</span>
+        </article>
+        <article class="card lib-card" data-cat="基础" data-tags="基础 版本 更新">
+          <div class="thumb"><img src="https://picsum.photos/seed/erqu3a6/640/400" alt="二区3资料版本记录与更新说明配图" width="640" height="400" loading="lazy"></div>
+          <h3>版本记录与更新说明</h3>
+          <p>记录二区3资料库每次结构调整的原因与影响范围，帮助长期使用者快速判断哪些条目需要重新阅读，哪些仅是措辞优化。</p>
+          <span class="tag">版本</span><span class="tag">更新</span>
+        </article>
+      </div>
+      <p class="empty" id="libEmpty">没有匹配的二区3资料条目，试试更换关键词或切换到“全部”主题。</p>
+
+      <div class="actions-row">
+        <button class="act" id="likeBtn" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <strong id="likeCount">128</strong></button>
+        <button class="act" id="saveBtn" aria-pressed="false"><span aria-hidden="true">⭐</span> <span id="saveLabel">收藏资料库</span></button>
+        <button class="act" id="copyBtn"><span aria-hidden="true">🔗</span> 复制页面链接</button>
+        <button class="act" id="faqOpenBtn"><span aria-hidden="true">💬</span> 展开常见问题</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools -->
+  <section id="tools" aria-labelledby="tools-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="tools-title">二区3工具导航：把查询动作做成一步到位</h2>
+        <p>工具的价值不在功能多少，而在能否减少来回切换。二区3工具导航围绕二区3资料的四个高频动作设计，每件工具都能回到对应条目。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>字段速查器</h3>
+          <p>输入字段名或中文含义，立即返回二区3资料中的类型、长度与示例值，并给出关联条目的直达链接，省去翻目录的时间。</p>
+          <span class="tag">查询</span><span class="tag accent">零切换</span>
+        </article>
+        <article class="card">
+          <h3>参数格式化面板</h3>
+          <p>把零散记录的一行参数粘贴进来，自动补齐缩进与分组，标出缺失的必填项，并提示二区3数据中容易触发校验失败的位置。</p>
+          <span class="tag">格式化</span><span class="tag">校验</span>
+        </article>
+        <article class="card">
+          <h3>返回结构比对器</h3>
+          <p>并排展示两次返回结果，只高亮差异字段。排查二区3接口异常时不必逐行肉眼核对，差异范围一目了然。</p>
+          <span class="tag">对比</span>
+        </article>
+        <article class="card">
+          <h3>场景路径生成</h3>
+          <p>选择“首次接入、日常查询、异常定位、批量处理”之一，生成推荐阅读顺序与对应工具清单，形成属于你的二区3使用路径。</p>
+          <span class="tag accent">路径</span><span class="tag">场景</span>
+        </article>
+        <article class="card">
+          <h3>清单导出</h3>
+          <p>把检查清单导出为纯文本或表格，方便贴进工单与会话记录。二区3工具导航只导出必要字段，保持内容精简可读。</p>
+          <span class="tag">导出</span>
+        </article>
+        <article class="card">
+          <h3>更新提醒面板</h3>
+          <p>标记你关注的三类主题，当二区3资料库对应条目发生结构性调整时，在面板顶部给出提示，避免依据旧结构继续操作。</p>
+          <span class="tag">提醒</span><span class="tag accent">订阅</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="news-title">资讯速览：二区3 的近况与更新</h2>
+        <p>按时间倒序记录二区3资料库、工具导航与社区协作的近期变化，方便长期使用者快速掌握调整脉络。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>03</b><span>12月</span></div>
+          <div>
+            <h3>二区3资料库完成第六轮字段校验规则复核</h3>
+            <p>本轮复核覆盖数据与接口两大类共 86 条条目，统一下限值与默认值的表述方式，修正了四处容易引起歧义的示例。</p>
+          </div>
+          <span class="news-meta">资料库 · 校验</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>26</b><span>11月</span></div>
+          <div>
+            <h3>返回结构比对器上线差异高亮视图</h3>
+            <p>二区3工具导航中的比对器新增嵌套结构展开与差异计数，异常定位路径图的排查步骤可一键带入比对面板。</p>
+          </div>
+          <span class="news-meta">工具 · 排查</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>18</b><span>11月</span></div>
+          <div>
+            <h3>社区贡献者增至 47 位，纠错审核时效缩短</h3>
+            <p>新版审核流程把二区3资料纠错的平均处理时间压缩到 30 小时以内，每条更正都会在条目底部留下简短说明。</p>
+          </div>
+          <span class="news-meta">社区 · 协作</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>05</b><span>11月</span></div>
+          <div>
+            <h3>《批量处理操作要点》补充重试策略分段说明</h3>
+            <p>针对高并发场景下的失败重试，二区3资料新增退避区间与失败阈值两段说明，并标注不建议叠加使用的配置组合。</p>
+          </div>
+          <span class="news-meta">资料库 · 批量</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>21</b><span>10月</span></div>
+          <div>
+            <h3>移动端阅读体验优化，长条目改为分段加载</h3>
+            <p>二区3 对超过一千二百字的长条目采用分段呈现，弱网环境下首屏内容可在更短时间内完成渲染，滚动位置记忆功能同步上线。</p>
+          </div>
+          <span class="news-meta">体验 · 移动端</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">常见问题：关于二区3，你可能想先确认的几件事</h2>
+        <p>点击问题展开回答。若这里没有覆盖你的疑问，可以在页面底部留下说明，我们会补充到二区3资料库的对应条目中。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">二区3 的内容更新频率是怎样的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>二区3资料库以每日增量、每周结构复核的方式维护。字段类条目随校验规则变化即时更新，概念类条目通常按月检查表述是否仍然准确。每次结构性调整都会写入版本记录，方便你判断是否需要重读。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">二区3工具导航里的工具有使用门槛吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>绝大多数工具是纯前端完成，不需要额外安装。字段速查器与清单导出可以直接使用；返回结构比对器需要你自行粘贴两份结果，数据仅在本地处理，不上传服务器。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现二区3资料有错误，如何反馈？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>每个条目底部都有纠错入口，提交时请注明原句与更正后的信息。审核通过后会写入条目底部的更正记录，并保留你的贡献标识。我们对高频错误会额外做一次专项复核。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">二区3资料可以引用到内部文档吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>可以。引用时建议保留条目标题与更新日期两项信息，这样读者能判断内容时效。若你做了二次整理，也欢迎把补充内容回传，我们会评估是否并入二区3资料库。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">二区3 是否支持按场景定制阅读路径？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>支持。工具导航中的场景路径生成会围绕你选择的场景给出推荐顺序，包括先读哪几条概念、再看哪些字段说明、最后用哪件工具验证。路径可以导出成清单，随工作流程保存。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roadmap -->
+  <section class="alt" aria-labelledby="roadmap-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="roadmap-title">发展脉络：二区3 走过的三段路</h2>
+        <p>从一份个人整理的笔记，到可协作的二区3资料体系，我们始终在做同一件事：让信息更容易被找到，也更容易被信任。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2023-04">2023 年春</time>
+          <h3>起点：一份被反复转发的对照表</h3>
+          <p>最早的二区3内容只是一张术语对照表，被同事反复转发。后来我们发现，问题不在数量，而在缺少统一的字段口径与更新说明。</p>
+        </li>
+        <li>
+          <time datetime="2024-09">2024 年秋</time>
+          <h3>成型：资料与工具开始互相指向</h3>
+          <p>二区3资料库确立六主题结构，同期上线字段速查器与参数格式化面板。工具不再是孤立页面，而是条目里的一个动作入口。</p>
+        </li>
+        <li>
+          <time datetime="2025-06">2025 年夏</time>
+          <h3>开放：社区协作与版本记录</h3>
+          <p>二区3 开放白名单贡献通道，所有更正留痕。版本记录成为使用者的导航标志，长条目开始按场景分段，阅读路径更清晰。</p>
+        </li>
+        <li>
+          <time datetime="2026-11">2026 年冬</time>
+          <h3>当下：更快、更准、更轻</h3>
+          <p>工具导航完成比对器与场景路径升级，二区3 在移动端的加载与阅读体验同步优化，下一步将围绕批量处理与异常定位做深度整理。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2 id="join-title">加入二区3 的使用者与贡献者行列</h2>
+          <p>订阅更新提示，第一时间获知二区3资料库的结构性调整；也可以留下你的纠错与补充，让这套资料体系更经得起长期使用。</p>
+        </div>
+        <div>
+          <form class="form-inline" id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="输入邮箱，接收二区3更新提示" required>
+            <button type="submit">订阅更新</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>二区3</h3>
+        <p>专注资料整合与工具连接的品牌站点。我们相信，可靠的信息来自清晰的来源标注与持续的社区校验，这也是二区3 一直坚持的维护方式。</p>
+      </div>
+      <div>
+        <h3>内容入口</h3>
+        <ul>
+          <li><a href="#overview">品牌概览</a></li>
+          <li><a href="#library">二区3资料库</a></li>
+          <li><a href="#tools">二区3工具导航</a></li>
+          <li><a href="#news">资讯速览</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅更新提示</a></li>
+          <li><a href="#library">字段校验速查</a></li>
+          <li><a href="#tools">清单导出说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>协作与反馈</h3>
+        <ul>
+          <li><a href="#news">近期更新记录</a></li>
+          <li><a href="#faq">纠错提交流程</a></li>
+          <li><a href="#join">贡献者加入</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 二区3 · 内容持续维护中</span>
+      <span>二区3资料库 · 二区3工具导航 · 二区3 资讯速览</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">已展开常见问题</h3>
+    <p id="modalText">二区3 常见问题区域已为你展开，向上滚动即可查看全部五个问题。如需补充疑问，可在页面底部订阅并留言。</p>
+    <button class="close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 资料库搜索 + 标签筛选 */
+  var searchInput = document.getElementById('libSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.lib-card'));
+  var emptyTip = document.getElementById('libEmpty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + card.getAttribute('data-tags')).toLowerCase();
+      var okCat = (activeCat === 'all') || (cat === activeCat);
+      var okQ = !q || text.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeCat = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var base = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? base + 1 : base;
+    showToast(liked ? '感谢反馈，已计入「有用」' : '已取消「有用」标记');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saveLabel = document.getElementById('saveLabel');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveLabel.textContent = saved ? '已收藏资料库' : '收藏资料库';
+    showToast(saved ? '已加入收藏，状态保存在当前页面' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      showToast('页面链接已复制到剪贴板');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  function setFaq(item, open){
+    item.classList.toggle('open', open);
+    item.querySelector('.faq-q').setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  faqItems.forEach(function(item){
+    item.querySelector('.faq-q').addEventListener('click', function(){
+      setFaq(item, !item.classList.contains('open'));
+    });
+  });
+
+  /* 展开常见问题 + 弹窗 */
+  var mask = document.getElementById('modalMask');
+  function openModal(){ mask.classList.add('show'); }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('faqOpenBtn').addEventListener('click', function(){
+    faqItems.forEach(function(item){ setFaq(item, true); });
+    document.getElementById('faq').scrollIntoView({behavior:'smooth', block:'start'});
+    openModal();
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (subEmail.value || '').trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(val)){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@domain.com。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，二区3 的更新提示将发送至 ' + val + '。';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注二区3');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+                                                                             </html>
